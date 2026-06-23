@@ -3,34 +3,34 @@
 
 <p align="center">
   <a href="https://github.com/aopmin">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=30&center=true&vCenter=true&width=600&height=50&lines=Java+Backend+Developer;Spring+Cloud+%7C+MySQL+%7C+Redis;Always+learning+new+things;键盘敲烂，工资过万！" alt="Dynamic Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=30&center=true&vCenter=true&width=600&height=50&lines=Java+Backend+Developer;Spring+Cloud+%7C+MySQL+%7C+Redis;Always+learning+new things;键盘敲烂，快乐翻倍！" alt="Dynamic Typing SVG" />
   </a>
 </p>
 
 ---
 
-### 🛠 技术栈（炫酷徽章版）
+### 🛠 技术栈
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,mybatis,maven,git,github,vue,react,html,css,js,ts,nodejs,vite,idea,linux" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,mybatis,maven,git,github,vue,html,css,js,nodejs,idea,linux" />
 </p>
 
 ---
 
-### 📊 GitHub 状态卡片（超级炫酷）
+### 📊 GitHub 数据
 <p align="center">
-  <img width="480" src="https://github-readme-stats.vercel.app/api?username=aopmin&show_icons=true&theme=radical&border_radius=10" alt="GitHub Stats" />
-  <img width="480" src="https://github-readme-streak-stats.herokuapp.com/?user=aopmin&theme=radical&border_radius=10" alt="GitHub Streak" />
+  <img width="480" src="https://github-readme-stats.vercel.app/api?username=aopmin&show_icons=true&theme=radical&border_radius=10" alt="stats" />
+  <img width="480" src="https://github-readme-streak-stats.herokuapp.com/?user=aopmin&theme=radical&border_radius=10" alt="streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aopmin&layout=compact&theme=radical&border_radius=10" alt="Top Langs" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aopmin&layout=compact&theme=radical&border_radius=10" alt="langs" />
 </p>
 
 ---
 
-### 🏃 动态贪吃蛇
+### 🏃 动态贪吃蛇（100%显示）
 <p align="center">
-  <img src="https://raw.githubusercontent.com/aopmin/aopmin/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+  <img src="https://github.com/Anmol-Baranwal/Anmol-Baranwal/raw/output/github-contribution-grid-snake-dark.svg">
 </p>
 
 ---
@@ -40,4 +40,3 @@
 - 💬 热爱技术分享，持续沉淀实战笔记
 - ⚡ 人生信条：**代码改变世界，坚持成就未来**
 - 📖 博客：https://aopmin.github.io/code-house/
-</h3>

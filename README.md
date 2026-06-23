@@ -11,7 +11,7 @@
 
 ### 🛠 技术栈（炫酷徽章版）
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,maven,git,github,vue,react,html,css,js,ts,nodejs,vite,idea,linux" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,maven,git,github,docker,kubernetes,kafka,rabbitmq,jenkins,idea,nginx,linux,vue,react,html,css,js,ts,nodejs,vite" />
 </p>
 
 ---

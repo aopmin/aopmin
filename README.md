@@ -1,9 +1,9 @@
-<h1 align="center">Hi 👋, I'm aopmin</h1>
-<h3 align="center">专注 Java 后端 & 全栈开发 | 持续学习，持续输出</h3>
+<h1 align="left">Hi 👋, I'm aopmin</h1>
+<h3 align="left">专注 Java 后端 & 全栈开发 | 持续学习，持续输出</h3>
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/aopmin">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=30&center=true&vCenter=true&width=600&height=50&lines=Java+Backend+Developer;Spring+Cloud+%7C+MySQL+%7C+Redis;Always+learning+new+things;键盘敲烂，工资过万！" alt="Dynamic Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=30&center=true&vCenter=true&width=600&height=50&lines=Java+Backend+Developer;Spring+Cloud+%7C+MySQL+%7C+Redis;Always+learning+new+things;键盘敲烂，快乐翻倍！" alt="Dynamic Typing SVG" />
   </a>
 </p>
 

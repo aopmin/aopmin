@@ -9,15 +9,15 @@
 
 ---
 
-### 🛠 技术栈（炫酷徽章版）
-<p align="center">
+### 🛠 技术栈
+<p align="left">
   <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,maven,git,github,docker,kubernetes,kafka,rabbitmq,jenkins,idea,nginx,linux,vue,react,html,css,js,ts,nodejs,vite" />
 </p>
 
 ---
 
-### 🏃 动态贪吃蛇（100%显示）
-<p align="center">
+### 🏃 动态贪吃蛇
+<p align="left">
   <img src="https://github.com/Anmol-Baranwal/Anmol-Baranwal/raw/output/github-contribution-grid-snake-dark.svg">
 </p>
 
